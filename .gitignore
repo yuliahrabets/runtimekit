@@ -1,0 +1,16 @@
+# Compiled output
+lib/
+
+# Code coverage output
+coverage/
+
+# NPM stuff
+node_modules/
+npm-debug.log*
+runtimekit-*.tgz
+
+# Mac stuff
+.DS_Store
+
+.size-snapshot.json
+test-output/

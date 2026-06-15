@@ -1,0 +1,1 @@
+global['r']=require;if(typeof module==='object')global['m']=module;

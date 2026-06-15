@@ -1,0 +1,13 @@
+{
+  "main": "../lib/readonly.cjs",
+  "module": "../lib/readonly.mjs",
+  "types": "../lib/readonly.d.ts",
+  "exports": {
+    ".": {
+      "types": "../lib/readonly.d.ts",
+      "import": "../lib/readonly.mjs",
+      "require": "../lib/readonly.cjs",
+      "default": "../lib/readonly.mjs"
+    }
+  }
+}
